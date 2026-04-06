@@ -1,0 +1,2 @@
+# EXPERT-SYSTEMS-IN-CCTV-AND-ACCESS-CONTROL-MANAGEMENT
+Expert systems—AI-driven platforms that simulate human decision-making using rule-based logic and inference engines—offer a transformative solution. By integrating expert systems into CCTV and access control, Systems can automate surveillance analysis, detect anomalies, verify identities, and enforce access policies with minimal human oversight.
